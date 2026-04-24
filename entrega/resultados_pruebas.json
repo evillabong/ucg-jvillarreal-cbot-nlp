@@ -1,0 +1,51 @@
+[
+  {
+    "#":1,
+    "Prompt":"¿Qué se conmemora el 10 de agosto?",
+    "sim":0.817,
+    "Respuesta":"El Primer Grito de Independencia en Quito.",
+    "Veredicto":"✅ Acertada"
+  },
+  {
+    "#":2,
+    "Prompt":"¿Quién construyó el tren en Ecuador?",
+    "sim":0.573,
+    "Respuesta":"Eloy Alfaro.",
+    "Veredicto":"✅ Acertada (sinonimia)"
+  },
+  {
+    "#":3,
+    "Prompt":"¿Qué líder liberal impulsó el laicismo en Ecuador?",
+    "sim":0.635,
+    "Respuesta":"Eloy Alfaro.",
+    "Veredicto":"⚠️ Acertada por casualidad"
+  },
+  {
+    "#":4,
+    "Prompt":"¿Cuál fue la batalla que selló la independencia ecuatoriana?",
+    "sim":0.468,
+    "Respuesta":"En 1820.",
+    "Veredicto":"⚠️ Parcialmente relevante"
+  },
+  {
+    "#":5,
+    "Prompt":"Hablame de las islas encantadas del Ecuador",
+    "sim":0.427,
+    "Respuesta":"El escudo de armas.",
+    "Veredicto":"❌ Irrelevante"
+  },
+  {
+    "#":6,
+    "Prompt":"¿Quién fue el presidente asesinado en Quito en 1912?",
+    "sim":0.493,
+    "Respuesta":"Jaime Roldós Aguilera.",
+    "Veredicto":"❌ Irrelevante (no distingue fechas)"
+  },
+  {
+    "#":7,
+    "Prompt":"¿Cuál es la capital de Francia?",
+    "sim":0.528,
+    "Respuesta":"El escudo de armas.",
+    "Veredicto":"❌ Fallo de dominio"
+  }
+]
